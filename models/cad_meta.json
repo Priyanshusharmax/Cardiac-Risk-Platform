@@ -1,0 +1,1 @@
+{"threshold": 0.4946202470813896, "features": ["HighBP", "HighChol", "CholCheck", "BMI", "Smoker", "Diabetes", "PhysActivity", "Fruits", "Veggies", "HvyAlcoholConsump", "AnyHealthcare", "NoDocbcCost", "MentHlth", "Sex", "Age", "Education", "Income"]}
