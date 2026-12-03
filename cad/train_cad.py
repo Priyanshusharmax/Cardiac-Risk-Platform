@@ -55,7 +55,9 @@ cv_report("B: HistGB,  no consequence", hgb_model(), Xtr_B)
 
 # 5. Pick the final model's threshold on CV predictions (train only), then evaluate on test ONCE.
 FINAL = "B"   # <- change to "A" only if you can justify it after reading the results above
-cols = list(X_train.columns) if FINAL == "A" else list(Xtr_B.columns)
+FINAL_DROP = DROP + ["Income", "Education"]   # decided via ablate_features.py: costs ~0.007 PR-AUC, within 1 std
+cols = list(X_train.columns) if FINAL == "A" else [c for c in X_train.columns if c not in FINAL_DROP]
+print("final features (%d):" % len(cols), cols)
 oof = cross_val_predict(hgb_model(), X_train[cols], y_train, cv=cv, method="predict_proba", n_jobs=-1)[:, 1]
 prec, rec, thr = precision_recall_curve(y_train, oof)
 idx = max(i for i in range(len(thr)) if rec[i] >= 0.80)   # highest threshold that still catches >=80% of sick patients
