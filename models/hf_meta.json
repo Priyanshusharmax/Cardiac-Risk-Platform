@@ -1,0 +1,1 @@
+{"threshold": 0.3769499946423658, "features": ["ejection_fraction", "serum_creatinine"], "config": ["2 feat (EF, creatinine)", "RandForest"]}
