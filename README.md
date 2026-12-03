@@ -75,4 +75,13 @@ Raw data is not committed. See `docs/` for data dictionaries and cleaning logs.
 ## Structure
 `prep_data.py` data cleaning | `cad/` and `hf/` training, calibration, SHAP | `app/app.py` Streamlit app | `models/` saved models | `docs/` dictionaries, cleaning logs, results
 
+<img width="303" height="697" alt="Screenshot 2026-12-03 204753" src="https://github.com/user-attachments/assets/51b7db57-7503-48b3-a5b2-97a1f43dcf6e" />
+<img width="321" height="695" alt="Screenshot 2026-12-03 204616" src="https://github.com/user-attachments/assets/9d920006-3c84-4b86-a2ed-3629375395ec" />
+<img width="670" height="772" alt="Screenshot 2026-12-03 204847" src="https://github.com/user-attachments/assets/582e8aa3-e8d1-4386-aad9-b51707793271" />
+<img width="680" height="588" alt="Screenshot 2026-12-03 204904" src="https://github.com/user-attachments/assets/b9b53242-94ef-4f8b-bf48-f76485a65635" />
+
+
+
+
+
 Author: Priyanshu Sharma
